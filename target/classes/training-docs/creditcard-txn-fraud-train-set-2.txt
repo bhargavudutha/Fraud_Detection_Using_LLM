@@ -1,0 +1,2 @@
+This transaction is genuine. Amount 12.50 at grocery store.
+This transaction is fraud. Amount 9999 at electronics store.
